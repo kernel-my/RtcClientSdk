@@ -1,0 +1,53 @@
+﻿#ifndef XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_NACK_H_
+#define XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_NACK_H_
+
+#include <vector>
+
+#include "xrtc/rtc/modules/rtp_rtcp/rtcp_packet/rtpfb.h"
+
+namespace xrtc
+{
+    namespace rtcp
+    {
+
+        class CommonHeader;
+
+        class Nack : public Rtpfb
+        {
+        public:
+            static const uint8_t kFeedbackMessageType = 1; // 表示NACK
+            Nack() = default;
+            ~Nack() override = default;
+
+            size_t BlockLength() const override;
+
+            bool Create(uint8_t *packet,
+                        size_t *index,
+                        size_t max_length,
+                        PacketReadyCallback callback) const override;
+
+            bool Parse(const rtcp::CommonHeader &packet);
+
+            const std::vector<uint16_t> packet_ids() const
+            {
+                return packet_ids_;
+            }
+
+        private:
+            static const size_t kNackItemLength = 4;
+            struct PackedNack
+            {
+                uint16_t first_pid; // 丢包起始的参考值
+                uint16_t bitmask;   // 位图
+            };
+
+            void Unpack();
+
+            std::vector<PackedNack> packed_;
+            std::vector<uint16_t> packet_ids_; // 解析后的数据，拿到丢包的id
+        };
+
+    } // namespace rtcp
+} // namespace xrtc
+
+#endif // XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_NACK_H_

@@ -1,0 +1,326 @@
+[
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/base/xrtc_global.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_global.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_global.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/base/xrtc_global.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/base/xrtc_http.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_http.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_http.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/base/xrtc_http.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/base/xrtc_json.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_json.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_json.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/base/xrtc_json.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/base/xrtc_utils.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_utils.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/base/xrtc_utils.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/base/xrtc_utils.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/device/cam_impl.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/device/cam_impl.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/device/cam_impl.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/device/cam_impl.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/device/mic_impl.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/device/mic_impl.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/device/mic_impl.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/device/mic_impl.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/base/in_pin.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/base/in_pin.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/base/in_pin.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/base/in_pin.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/base/media_chain.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/base/media_chain.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/base/media_chain.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/base/media_chain.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/base/out_pin.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/base/out_pin.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/base/out_pin.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/base/out_pin.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/base/xrtc_pusher.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/base/xrtc_pusher.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/base/xrtc_pusher.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/base/xrtc_pusher.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/chain/xrtc_preview.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/chain/xrtc_preview.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/chain/xrtc_preview.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/chain/xrtc_preview.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/chain/xrtc_push_stream.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/chain/xrtc_push_stream.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/chain/xrtc_push_stream.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/chain/xrtc_push_stream.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/filter/audio_processing_filter.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/audio_processing_filter.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/audio_processing_filter.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/filter/audio_processing_filter.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/filter/opus_encoder_filter.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/opus_encoder_filter.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/opus_encoder_filter.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/filter/opus_encoder_filter.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/filter/x264_encoder_filter.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/x264_encoder_filter.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/filter/x264_encoder_filter.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/filter/x264_encoder_filter.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/sink/d3d9_render_sink.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/sink/d3d9_render_sink.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/sink/d3d9_render_sink.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/sink/d3d9_render_sink.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/sink/xrtc_media_sink.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/sink/xrtc_media_sink.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/sink/xrtc_media_sink.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/sink/xrtc_media_sink.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/source/xrtc_audio_source.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/source/xrtc_audio_source.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/source/xrtc_audio_source.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/source/xrtc_audio_source.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/media/source/xrtc_video_source.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/media/source/xrtc_video_source.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/media/source/xrtc_video_source.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/media/source/xrtc_video_source.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/audio/audio_send_stream.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/audio/audio_send_stream.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/audio/audio_send_stream.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/audio/audio_send_stream.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/congestion_controller/google_cc/google_cc_network_controller.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/congestion_controller/google_cc/google_cc_network_controller.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/congestion_controller/google_cc/google_cc_network_controller.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/congestion_controller/google_cc/google_cc_network_controller.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/interval_budget.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/interval_budget.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/interval_budget.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/interval_budget.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/pacing_controller.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/pacing_controller.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/pacing_controller.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/pacing_controller.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/round_robin_packet_queue.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/round_robin_packet_queue.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/round_robin_packet_queue.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/round_robin_packet_queue.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/task_queue_paced_sender.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/task_queue_paced_sender.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/pacing/task_queue_paced_sender.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/pacing/task_queue_paced_sender.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/common_header.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/common_header.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/common_header.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/common_header.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/nack.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/nack.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/nack.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/nack.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/receiver_report.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/receiver_report.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/receiver_report.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/receiver_report.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/report_block.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/report_block.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/report_block.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/report_block.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/rtpfb.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/rtpfb.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/rtpfb.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/rtpfb.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/sender_report.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/sender_report.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/sender_report.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/sender_report.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/transport_feedback.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/transport_feedback.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_packet/transport_feedback.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_packet/transport_feedback.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_receiver.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_receiver.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_receiver.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_receiver.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_sender.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_sender.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtcp_sender.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtcp_sender.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_format.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_format.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_format.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_format.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_format_h264.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_format_h264.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_format_h264.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_format_h264.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_header_extension_map.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_header_extension_map.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_header_extension_map.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_header_extension_map.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_header_extensions.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_header_extensions.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_header_extensions.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_header_extensions.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_packet.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_packet.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_packet.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_packet.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_packet_to_send.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_packet_to_send.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_packet_to_send.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_packet_to_send.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_rtcp_defines.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_rtcp_defines.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_rtcp_defines.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_rtcp_defines.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_rtcp_impl.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_rtcp_impl.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_rtcp_impl.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_rtcp_impl.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_utils.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_utils.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/modules/rtp_rtcp/rtp_utils.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/modules/rtp_rtcp/rtp_utils.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/pc/peer_connection.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/peer_connection.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/peer_connection.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/pc/peer_connection.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/pc/rtp_transport_controller_send.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/rtp_transport_controller_send.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/rtp_transport_controller_send.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/pc/rtp_transport_controller_send.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/pc/session_description.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/session_description.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/session_description.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/pc/session_description.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/pc/transport_controller.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/transport_controller.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/pc/transport_controller.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/pc/transport_controller.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/rtc/video/video_send_stream.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/rtc/video/video_send_stream.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/rtc/video/video_send_stream.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/rtc/video/video_send_stream.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -Dxrtc_EXPORTS -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -g -fPIC -o xrtc/CMakeFiles/xrtc.dir/xrtc.cpp.o -c /home/xulong/test/xrtcsdk_20251230/xrtc/xrtc.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/xrtc/xrtc.cpp",
+  "output": "xrtc/CMakeFiles/xrtc.dir/xrtc.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/NIM_Duilib_Framework -g -o examples/windows/CMakeFiles/windemo.dir/src/basic_form.cpp.o -c /home/xulong/test/xrtcsdk_20251230/examples/windows/src/basic_form.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/examples/windows/src/basic_form.cpp",
+  "output": "examples/windows/CMakeFiles/windemo.dir/src/basic_form.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/NIM_Duilib_Framework -g -o examples/windows/CMakeFiles/windemo.dir/src/main.cpp.o -c /home/xulong/test/xrtcsdk_20251230/examples/windows/src/main.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/examples/windows/src/main.cpp",
+  "output": "examples/windows/CMakeFiles/windemo.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/NIM_Duilib_Framework -g -o examples/windows/CMakeFiles/windemo.dir/src/ui_wnd.cpp.o -c /home/xulong/test/xrtcsdk_20251230/examples/windows/src/ui_wnd.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/examples/windows/src/ui_wnd.cpp",
+  "output": "examples/windows/CMakeFiles/windemo.dir/src/ui_wnd.cpp.o"
+},
+{
+  "directory": "/home/xulong/test/xrtcsdk_20251230/build",
+  "command": "/usr/bin/g++ -I/home/xulong/test/xrtcsdk_20251230 -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/out/install/x86-Debug/Linux/include -I/home/xulong/test/xrtcsdk_20251230/../xrtc-third_party/NIM_Duilib_Framework -g -o examples/windows/CMakeFiles/windemo.dir/src/video_wnd.cpp.o -c /home/xulong/test/xrtcsdk_20251230/examples/windows/src/video_wnd.cpp",
+  "file": "/home/xulong/test/xrtcsdk_20251230/examples/windows/src/video_wnd.cpp",
+  "output": "examples/windows/CMakeFiles/windemo.dir/src/video_wnd.cpp.o"
+}
+]

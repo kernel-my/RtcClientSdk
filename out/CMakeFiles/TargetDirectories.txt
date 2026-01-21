@@ -1,0 +1,10 @@
+/home/xulong/test/xrtcsdk_20251230/out/CMakeFiles/edit_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/CMakeFiles/rebuild_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/xrtc/CMakeFiles/xrtc.dir
+/home/xulong/test/xrtcsdk_20251230/out/xrtc/CMakeFiles/edit_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/xrtc/CMakeFiles/rebuild_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/examples/CMakeFiles/edit_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/examples/CMakeFiles/rebuild_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/examples/windows/CMakeFiles/windemo.dir
+/home/xulong/test/xrtcsdk_20251230/out/examples/windows/CMakeFiles/edit_cache.dir
+/home/xulong/test/xrtcsdk_20251230/out/examples/windows/CMakeFiles/rebuild_cache.dir

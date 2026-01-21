@@ -1,0 +1,40 @@
+﻿#ifndef XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_REPORT_BLOCK_H_
+#define XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_REPORT_BLOCK_H_
+
+#include <stdint.h>
+
+namespace xrtc
+{
+    namespace rtcp
+    {
+
+        class ReportBlock
+        {
+        public:
+            static const size_t kLength = 24;
+            ReportBlock() = default;
+            ~ReportBlock() = default;
+
+            bool Parse(const uint8_t *buffer, size_t len);
+
+            uint32_t source_ssrc() const { return source_ssrc_; }
+            uint32_t last_sr() const { return last_sr_; }
+            uint32_t delay_since_last_sr() const { return delay_since_last_sr_; }
+            int32_t packets_lost() const { return cumulative_packets_lost_; }
+            uint8_t fraction_lost() const { return fraction_lost_; }
+            uint32_t jitter() const { return jitter_; }
+
+        private:
+            uint32_t source_ssrc_ = 0;
+            uint8_t fraction_lost_ = 0;                     // 丢包率
+            int32_t cumulative_packets_lost_ = 0;           // 累计丢包的个数
+            uint32_t exetened_highest_sequence_number_ = 0; // 扩展的序列号
+            uint32_t jitter_ = 0;                           // 网络都懂
+            uint32_t last_sr_ = 0;                          // 最后接收到SR的时间
+            uint32_t delay_since_last_sr_ = 0;              // 服务器端处理的延时
+        };
+
+    } // namespace rtcp
+} // namespace xrtc
+
+#endif // XRTCSDK_XRTC_RTC_MODULES_RTP_RTCP_RTCP_PACKET_REPORT_BLOCK_H_

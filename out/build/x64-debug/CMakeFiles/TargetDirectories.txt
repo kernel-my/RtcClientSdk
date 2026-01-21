@@ -1,0 +1,10 @@
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/CMakeFiles/edit_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/xrtc/CMakeFiles/xrtc.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/xrtc/CMakeFiles/edit_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/xrtc/CMakeFiles/rebuild_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/examples/CMakeFiles/edit_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/examples/CMakeFiles/rebuild_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/examples/windows/CMakeFiles/windemo.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/examples/windows/CMakeFiles/edit_cache.dir
+Z:/test/xrtcsdk_20251230/out/build/x64-debug/examples/windows/CMakeFiles/rebuild_cache.dir
