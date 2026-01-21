@@ -1,6 +1,6 @@
 # RtcClientSdk
 
-1.这个SDK是基于windows开发的推流客户端，兼容p2p和直播live
+1.这个SDK是基于WebRTC开发的windows推流客户端，兼容p2p和直播live
 
 2.该客户端集成了pacing平滑发送
 
